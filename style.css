@@ -1,0 +1,54 @@
+body {
+  text-align: center;
+  background-color: rgb(255, 198, 208);
+
+  background-image: url(images/flowerborder.png);
+  background-size: cover; /* Scale image to cover entire area */
+  background-position: center; /* Center the image */
+  background-repeat: no-repeat; /* Prevent tiling */
+  background-attachment: fixed; /* Keep image fixed when scrolling */
+
+  font-family: "superstar";
+}
+
+@font-face {
+  font-family: "superstar";
+  src: url(Super\ Starfish.ttf);
+  format: ("truetype");
+}
+
+.cats {
+  width: 500px;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+}
+
+.text {
+  margin-top: 300px;
+  margin-bottom: auto;
+}
+
+.buttons {
+  text-align: center;
+  word-spacing: 80 px;
+}
+
+.links {
+  text-decoration: none;
+  padding: 20px 30px;
+  background-color: rgb(183, 129, 235);
+  font-size: 20px;
+  color: rgb(255, 189, 230);
+  border: 5px solid rgb(78, 41, 64);
+  border-radius: 5px;
+
+  margin: 30px; /*space inbetween buttons*/
+}
+
+a:hover {
+  color: red;
+  border-color: red;
+}
